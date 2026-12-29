@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿<div align="center">
   <img src="assets/hero_banner.png" alt="Polyglot Algorithm Hub Singularity Banner" width="100%" style="border-radius: 15px; box-shadow: 0 0 30px rgba(0, 242, 234, 0.3);" />
 
